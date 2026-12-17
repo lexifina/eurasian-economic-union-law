@@ -2,6 +2,20 @@
 "layout": "mezhdunarodnye-dogovory/<act id>/ (international treaties: Договор, Соглашение, Протокол); resheniya/<act id>/ (decisions: Решение)",
 "since": "2026-12-17",
 "note": "Act folders before the layout move were at the top of the repository, named by the act id; paths maps each id to its folder.",
+"place": [
+[
+"eaeu-board-doc-\\d+",
+"resheniya/\\g<0>"
+],
+[
+"(?:dogovor|soglashenie|protokol)-.+",
+"mezhdunarodnye-dogovory/\\g<0>"
+],
+[
+"reshenie-.+",
+"resheniya/\\g<0>"
+]
+],
 "paths": {
 "dogovor-o-evraziyskom-ekonomicheskom-soyuze": "mezhdunarodnye-dogovory/dogovor-o-evraziyskom-ekonomicheskom-soyuze",
 "eaeu-act-1014": "resheniya/eaeu-act-1014",
