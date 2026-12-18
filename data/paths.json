@@ -14,8 +14,24 @@
 [
 "reshenie-.+",
 "resheniya/\\g<0>"
-]
 ],
+{
+"id": "eaeu-act-\\d+",
+"trailers": {
+"Kind": "treaty",
+"Law": "(?:Договор|[СC]оглашение|Протокол)\\b.*"
+},
+"to": "mezhdunarodnye-dogovory/\\g<0>"
+},
+{
+"id": "eaeu-act-\\d+",
+"trailers": {
+"Law": "Решение\\b.*"
+},
+"to": "resheniya/\\g<0>"
+}
+],
+"unplaced": "hold",
 "paths": {
 "dogovor-o-evraziyskom-ekonomicheskom-soyuze": "mezhdunarodnye-dogovory/dogovor-o-evraziyskom-ekonomicheskom-soyuze",
 "eaeu-act-1014": "resheniya/eaeu-act-1014",
